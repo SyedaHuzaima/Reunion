@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101513">
+  <title>REUNION </title>
+ 
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="effects.css">
+</head>
+<body>
+  <main id="experience" aria-live="polite">
+    <div id="background"></div>
+    <div class="shade" aria-hidden="true"></div>
+ 
+    <header class="topbar">
+      <button class="wordmark" id="homeButton" aria-label="Return to title">REUNION</button>
+      <div class="top-actions">
+        <button class="small-button" id="journalButton">Memories <span id="memoryCount">0</span></button>
+        <button class="small-button" id="audioButton" aria-pressed="false">Sound: Off</button>
+      </div>
+    </header>
+ <div class="poem-content">
+    <p class="scene-number"></p>
+
+    <h1 class="scene-title"></h1>
+
+    <div class="poem-lines">
+      <p></p>
+    </div>
+</div>
+<div class="explore-links">
+    <button class="poem-link"></button>
+</div>
+    <div class="floating-words">
+    <span class="floating-word word-one">dream</span>
+    <span class="floating-word word-two">heaven</span>
+    <span class="floating-word word-three">hope</span>
+    <span class="floating-word word-four">grief</span>
+</div>
+    <section id="titleScreen" class="title-screen">
+      <p class="eyebrow">A POEM ABOUT DREAMS</p>
+      <!-- Background image -->
+    
+    <!-- Dark overlay -->
+    <div id="overlay"></div>
+
+    <!-- Title page -->
+    <div id="title-page"></div>
+      <h1>REUNION</h1>
+      <p class="title-subtitle">Somewhere between dreams and reality.</p>
+      <button id="beginButton" class="primary-button">Begin the journey</button>
+      <p class="title-hint"></p>
+    </section>
+
+    <section id="sceneScreen" class="scene-screen" hidden>
+      <div class="scene-heading">
+        <p class="eyebrow" id="sceneNumber"></p>
+        <h2 id="sceneTitle"></h2>
+      </div>
+
+      <article id="poemText" class="poem-text"></article>
+      <div id="hotspots" class="hotspots" aria-label="Explore interactive objects"></div>
+
+      <div class="scene-bottom">
+        <p id="instruction">Explore the surroundings.</p>
+        <nav id="sceneLinks" class="scene-links" aria-label="Available paths"></nav>
+      </div>
+    </section>
+
+    <section id="memoryPanel" class="memory-panel" hidden>
+      <div class="panel-heading">
+        <div><p class="eyebrow">COLLECTED FRAGMENTS</p><h2>Memories</h2></div>
+        <button class="close-button" id="closeJournal" aria-label="Close memories">×</button>
+      </div>
+      <p class="panel-intro">Every fragment changes the shape of the journey.</p>
+      <div id="memoryList"></div>
+    </section>
+
+    <section id="revealPanel" class="reveal-panel" hidden>
+      <button class="close-button" id="closeReveal" aria-label="Close hidden text">×</button>
+      <p class="eyebrow">A HIDDEN FRAGMENT</p>
+      <p id="revealText"></p>
+      <button id="keepMemory" class="small-button">Keep this memory</button>
+    </section>
+
+    <div id="toast" class="toast" role="status"></div>
+    <audio id="ambientAudio"
+       src="audio/ambient.mp3"
+       loop
+       preload="auto">
+</audio>
+
+  </main>
+  <script src="script.js"></script>
+  <script src="effects.js"></script>
+</body>
+</html>
