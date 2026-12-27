@@ -1,0 +1,15 @@
+Add your 13 scene backgrounds here. See README.txt for exact filenames.
+images/dream-gate.jpg
+images/awakening.jpg
+images/forest-path.jpg
+images/voice-trail.jpg
+images/garden-of-silence.jpg
+images/ocean-route.jpg
+images/shadow-forest.jpg
+images/mountain-route.jpg
+images/ocean-route.jpg
+images/forgotten-room.jpg
+images/door.jpg
+images/nearness.jpg
+images/encounter2.jpeg
+images/reunion.jpeg

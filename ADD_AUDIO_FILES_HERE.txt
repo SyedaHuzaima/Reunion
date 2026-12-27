@@ -1,0 +1,2 @@
+Optional: add ambient.mp3 and chime.mp3. See README.txt.
+audio/ambient.mp3
